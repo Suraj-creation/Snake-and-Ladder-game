@@ -1,0 +1,5 @@
+{
+  "name": "Gunga and Reesu",
+  "description": "A modern, fully functional Snake and Ladder game featuring zig-zag movement, animated dice, and smooth transitions. Play solo against an AI or with a friend locally.",
+  "requestFramePermissions": []
+}
