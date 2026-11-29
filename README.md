@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Snakes &amp; Ladders project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Wooden snake, ladder, and die on a board-game corner" width="220">
 </p>
 
 <h1 align="center">Snakes &amp; Ladders</h1>
